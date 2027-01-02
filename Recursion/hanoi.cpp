@@ -13,7 +13,7 @@ cout <<"Step:" <<counter+1 << endl;
     TOH(n - 1, sou,des, hp);
     
     cout << "Move " << n << " from " << sou << " to " << des << endl;
-    TOH(n - 1, hp,hp, des);
+    TOH(n - 1, hp,sou, des);
 }
 int main(){
     int n;
